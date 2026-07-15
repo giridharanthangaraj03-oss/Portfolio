@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============ SEO META TAGS ============ -->
+  <title>Giridharan T | Java & React Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Giridharan T — MCA student, Java Developer and Web Developer specializing in React JS, MongoDB and full-stack web applications.">
+  <meta name="keywords" content="Giridharan T, Java Developer, React Developer, MCA Student, Web Developer Portfolio, Full Stack Developer">
+  <meta name="author" content="Giridharan T">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Giridharan T | Java & React Developer Portfolio">
+  <meta property="og:description" content="Building practical and innovative digital solutions — explore projects, skills and achievements.">
+  <meta property="og:image" content="assets/og-preview.jpg">
+
+  <!-- Favicon placeholder — replace assets/favicon.svg with your own icon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ FLOATING BACKGROUND GLOWS ============ -->
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--three" aria-hidden="true"></div>
+
+  <!-- ============ STICKY NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">G<span>T</span><span class="nav__logo-dot">.</span></a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link active-link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#achievements" class="nav__link">Achievements</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero container">
+      <p class="hero__eyebrow reveal">Hello, my name is</p>
+      <h1 class="hero__name reveal">Giridharan T</h1>
+
+      <h2 class="hero__role reveal">
+        <span id="typingText" class="typing-text">MCA Student</span><span class="typing-cursor">|</span>
+      </h2>
+
+      <p class="hero__tagline reveal">&ldquo;Building practical and innovative digital solutions.&rdquo;</p>
+
+      <div class="hero__actions reveal">
+        <a href="assets/Giridharan_T_Resume.pdf" class="btn btn--primary" download>
+          <span>Download Resume</span>
+        </a>
+        <a href="#contact" class="btn btn--ghost">Contact Me</a>
+        <a href="#projects" class="btn btn--ghost">View Projects</a>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container">
+      <p class="section__eyebrow reveal">Know me</p>
+      <h2 class="section__title reveal">About Me</h2>
+
+      <div class="about__grid">
+        <article class="glass-card about__text reveal">
+          <p>
+            I am a hard-working and adaptable MCA student with strong problem-solving and
+            analytical skills. I am passionate about web development and creating real-world
+            applications using modern technologies.
+          </p>
+          <p>
+            I enjoy turning ideas into working products — from booking systems to interactive
+            AR/VR experiences — and I'm always looking for the next challenge that helps me
+            grow as a developer.
+          </p>
+        </article>
+
+        <aside class="glass-card about__info reveal">
+          <ul class="info-list">
+            <li>
+              <span class="info-list__label">Email</span>
+              <a href="mailto:giridharan.thangaraj01@gmail.com">giridharan.thangaraj01@gmail.com</a>
+            </li>
+            <li>
+              <span class="info-list__label">Phone</span>
+              <a href="tel:+916380502626">+91 6380502626</a>
+            </li>
+            <li>
+              <span class="info-list__label">Languages</span>
+              <span>English, Tamil</span>
+            </li>
+            <li>
+              <span class="info-list__label">Role</span>
+              <span>MCA Student | Java Developer | Web Developer</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section container">
+      <p class="section__eyebrow reveal">What I work with</p>
+      <h2 class="section__title reveal">Skills</h2>
+
+      <div class="skills__grid">
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>Java</span><span class="skill-card__percent">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="90"></div></div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>HTML</span><span class="skill-card__percent">95%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="95"></div></div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>CSS</span><span class="skill-card__percent">90%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="90"></div></div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>JavaScript</span><span class="skill-card__percent">85%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="85"></div></div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>React JS</span><span class="skill-card__percent">88%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="88"></div></div>
+        </div>
+
+        <div class="glass-card skill-card reveal">
+          <div class="skill-card__head">
+            <span>MongoDB</span><span class="skill-card__percent">80%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="80"></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section container">
+      <p class="section__eyebrow reveal">Selected work</p>
+      <h2 class="section__title reveal">Projects</h2>
+
+      <div class="projects__grid">
+
+        <article class="glass-card project-card reveal">
+          <div class="project-card__index">01</div>
+          <h3>SPS Earthmovers Booking &amp; Billing System</h3>
+          <p>Developed a web-based booking and billing system using React JS and MongoDB.</p>
+          <ul class="tag-list">
+            <li>React JS</li><li>MongoDB</li><li>Node.js</li>
+          </ul>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-card__index">02</div>
+          <h3>AR/VR Doping Awareness Game</h3>
+          <p>Created an interactive AR/VR game project to promote doping awareness among athletes and students.</p>
+          <ul class="tag-list">
+            <li>AR/VR</li><li>Unity</li><li>Game Design</li>
+          </ul>
+        </article>
+
+        <article class="glass-card project-card reveal">
+          <div class="project-card__index">03</div>
+          <h3>Heat-to-Electricity Conversion Project</h3>
+          <p>Secured 3rd Prize at IIT Madras for the project presentation on converting waste heat into usable electricity.</p>
+          <ul class="tag-list">
+            <li>Research</li><li>Hardware</li><li>Sustainability</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section container">
+      <p class="section__eyebrow reveal">Academic background</p>
+      <h2 class="section__title reveal">Education</h2>
+
+      <div class="timeline">
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="glass-card timeline__card">
+            <span class="timeline__status">Pursuing</span>
+            <h3>MCA</h3>
+            <p>Nandha Engineering College, Erode</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="glass-card timeline__card">
+            <span class="timeline__status">CGPA: 7.08</span>
+            <h3>B.Sc Software Systems</h3>
+            <p>Kongu Engineering College</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="glass-card timeline__card">
+            <span class="timeline__status">58.05%</span>
+            <h3>HSC</h3>
+            <p>Higher Secondary Education</p>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="glass-card timeline__card">
+            <span class="timeline__status">84.08%</span>
+            <h3>SSLC</h3>
+            <p>Secondary School Leaving Certificate</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section id="achievements" class="section container">
+      <p class="section__eyebrow reveal">Recognition</p>
+      <h2 class="section__title reveal">Achievements</h2>
+
+      <div class="achievements__grid">
+
+        <article class="glass-card achievement-card reveal">
+          <div class="achievement-card__icon">🏆</div>
+          <h3>3rd Prize at IIT Madras</h3>
+          <p>Awarded for the Heat-to-Electricity Conversion project presentation.</p>
+        </article>
+
+        <article class="glass-card achievement-card reveal">
+          <div class="achievement-card__icon">🤝</div>
+          <h3>Student Coordinator</h3>
+          <p>Coordinated placement drives and industrial visits for fellow students.</p>
+        </article>
+
+        <article class="glass-card achievement-card reveal">
+          <div class="achievement-card__icon">💡</div>
+          <h3>AI &amp; IoT Symposiums</h3>
+          <p>Actively participated in symposiums exploring AI and IoT innovations.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container">
+      <p class="section__eyebrow reveal">Get in touch</p>
+      <h2 class="section__title reveal">Contact Me</h2>
+
+      <div class="glass-card contact__card reveal">
+        <p class="contact__intro">
+          Open to internships, placements and interesting collaborations.
+          Reach out — I usually reply within a day.
+        </p>
+
+        <div class="contact__details">
+          <a href="mailto:giridharan.thangaraj01@gmail.com" class="contact__item">
+            <span class="contact__label">Email</span>
+            <span>giridharan.thangaraj01@gmail.com</span>
+          </a>
+          <a href="tel:+916380502626" class="contact__item">
+            <span class="contact__label">Phone</span>
+            <span>+91 6380502626</span>
+          </a>
+        </div>
+
+        <a href="mailto:giridharan.thangaraj01@gmail.com" class="btn btn--primary contact__cta">
+          Contact Me
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Giridharan T. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
